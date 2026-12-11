@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>描く人のためのアカウント診断｜WSStudio(ダブリューエス スタジオ)</title>
+<meta name="description" content="依頼が来ない・読まれない・頒布が伸びない・事務で描く時間がない。イラストレーター・漫画家・ひとりサークルのアカウントや作品をじっくり見て、PDF 8ページの診断書をお届けします。WSStudio(ダブリューエス スタジオ)">
+<meta property="og:title" content="描く人のためのアカウント診断｜WSStudio">
+<meta property="og:description" content="もう持っている力を、まだ届いていない人へ。PDF 8ページの診断書をお届けします。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://wsstudio-office.github.io/consult/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fcfbff;--ink:#3f3852;--sub:#7a7290;--pale:#f1edfb;--lav:#b3a6dc;--deep:#7a6bb5;--rose:#e9b8c8;--line:#e6e0f5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;line-height:1.9}
+a{color:var(--deep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo img{height:38px}
+.logo b{font-weight:900;font-size:22px;letter-spacing:.02em;line-height:1.1}
+.logo small{display:block;font-size:10.5px;font-weight:500;color:var(--sub);letter-spacing:.1em}
+nav a{margin-left:22px;font-size:14px;color:var(--ink);text-decoration:none;font-weight:700}
+h1,h2,h3,.k,nav,.btn{font-feature-settings:"palt"}
+.top{background:radial-gradient(circle at 80% 20%,#fff 0,#f4f0fc 35%,#ebe4f8 70%,#f6eaf1 100%)}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center;padding:40px 0 90px}
+.hero .k{color:var(--deep);font-weight:700;font-size:16px}
+.hero h1{font-size:50px;font-weight:900;line-height:1.4;margin:12px 0 20px}
+.hero p{font-size:17px;color:#564d6a;margin:0 0 26px}
+.hero img{width:100%}
+.btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:11px 26px;border-radius:999px}
+.band{padding:80px 0}
+h2{font-size:30px;font-weight:900;margin:0 0 8px;display:flex;align-items:center;gap:10px}
+h2:before{content:"✦";color:var(--lav);font-size:20px}
+.lead{color:var(--sub);margin:0 0 34px}
+.worry{display:grid;grid-template-columns:1fr 1fr;gap:4px 40px;font-size:17px;margin:0;padding:0;list-style:none}
+.worry li{padding:14px 0;border-bottom:1.5px dashed var(--line)}
+.after{margin:34px 0 0;font-size:18px;line-height:2}
+.after b{background:linear-gradient(transparent 62%,#f3d9e5 62%)}
+.inside{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.inside ol{margin:0;padding:0;list-style:none;counter-reset:n}
+.inside li{counter-increment:n;padding:0 0 18px 52px;position:relative}
+.inside li:before{content:counter(n);position:absolute;left:0;top:2px;width:34px;height:34px;border-radius:50%;background:var(--pale);color:var(--deep);font-weight:900;text-align:center;line-height:34px}
+.inside li b{display:block;font-size:18px}
+.inside li span{color:var(--sub);font-size:15px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.menu a{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:start;background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:24px 26px;text-decoration:none;color:var(--ink)}
+.menu a:hover{border-color:var(--lav)}
+.menu img{width:110px;border-radius:6px;box-shadow:0 8px 18px -10px #5a4a80;border:1px solid var(--line)}
+.menu .for{font-size:13.5px;color:var(--deep);font-weight:700}
+.menu h3{font-size:21px;font-weight:900;margin:4px 0 6px;line-height:1.5}
+.menu p{margin:0 0 10px;font-size:15px;color:#564d6a}
+.menu .price{display:block;font-size:20px;font-weight:900;color:var(--ink);margin:2px 0 8px}
+.menu .price small{display:block;font-size:12.5px;font-weight:500;color:var(--sub)}
+h1,h2,h3,.lead,.flow b,.inside span,.menu p,.promise li,.hero p{word-break:auto-phrase}
+.menu .go{font-size:14px;font-weight:700;color:var(--deep)}
+.note{font-size:13.5px;color:var(--sub);margin:16px 0 0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.flow div{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px 18px;font-size:15px}
+.flow b{display:block;color:var(--deep);font-size:17px;margin-bottom:4px}
+.promise{display:grid;grid-template-columns:1fr 1fr;gap:10px 40px;margin:0;padding:0;list-style:none;font-size:16px}
+.promise li{padding:12px 0;border-bottom:1.5px dashed var(--line)}
+.promise li b{color:var(--deep)}
+.who{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:26px 30px;font-size:16px}
+.contact{background:linear-gradient(135deg,#d9cff2,#f3d9e5);text-align:center;padding:76px 0}
+.contact h2{justify-content:center}
+.contact p{color:#564d6a;margin:0 0 22px}
+.contact .mail{display:inline-block;background:#fff;color:var(--deep);font-size:22px;font-weight:900;text-decoration:none;padding:12px 32px;border-radius:999px}
+footer{text-align:center;font-size:13px;color:var(--sub);padding:30px 0}
+@media(max-width:760px){
+ .menu a{grid-template-columns:80px 1fr;gap:14px}.menu img{width:80px}
+ nav{display:none}
+ .hero{grid-template-columns:1fr;padding:20px 0 60px}.hero h1{font-size:34px}.hero img{max-width:260px;margin:0 auto;display:block}
+ .worry,.inside,.menu,.promise{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr 1fr}
+ .contact .mail{font-size:17px;padding:12px 20px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+<header><a class="logo" href="../"><img src="wmark.png" alt=""><span><b>WSStudio</b><small>ダブリューエス スタジオ</small></span></a>
+<nav><a href="#inside">診断書の中身</a><a href="#menu">4つの診断</a><a href="#flow">進め方</a><a href="#contact">ご依頼</a></nav></header>
+<div class="hero">
+<div><div class="k">描く人のためのアカウント診断</div>
+<h1>がんばっているのに<br>届かない人へ</h1>
+<p>イラストレーター・漫画家・ひとりサークルのアカウントや作品をじっくり見て、もう持っている力と、それを届ける次の一手をPDF 8ページの診断書にまとめてお届けします。</p>
+<a class="btn" href="#menu">4つの診断を見る</a></div>
+<img src="hero.png" alt="タブレットに表示した診断書の見本">
+</div>
+</div></div>
+
+<section class="band"><div class="wrap">
+<h2>こんなことで困っていませんか？</h2>
+<p class="lead">ひとつでも当てはまったら、まずは聞かせてください。</p>
+<ul class="worry">
+<li>前より依頼が減ってきた気がする</li>
+<li>がんばって描いても反応が少ない</li>
+<li>新刊を出したのに手に取ってもらえない</li>
+<li>何を直せばいいのか自分では分からない</li>
+<li>返信や締切の管理で描く時間が削られる</li>
+<li>人に相談したいけれど、ダメ出しはつらい</li>
+</ul>
+<p class="after">多くの場合、足りないのは絵の力ではありません。<br><b>もう持っている力が、まだ届いていない人に見えていない</b>だけです。</p>
+</div></section>
+
+<section class="band" id="inside" style="background:#fff"><div class="wrap">
+<h2>診断書の中身</h2>
+<p class="lead">お届けするのは、あなたのためだけに書いたPDF 8ページです。</p>
+<div class="inside">
+<ol>
+<li><b>診断結果のまとめ</b><span>5つの点から見た今のかたちと総評</span></li>
+<li><b>すでにできていること</b><span>実績・評価・作品から、あなたの強みを具体的に書き出します</span></li>
+<li><b>もう少しで伝わるところ</b><span>投稿や出品を数えて、見られていないところを確かめます</span></li>
+<li><b>伸ばす順番と直し方の見本</b><span>すぐできる順に、例文つきでお伝えします</span></li>
+<li><b>担当より</b><span>今日からできる小さな一歩と、3か月の目安</span></li>
+</ol>
+<div><img src="spread.png" alt="診断書の見本ページ" style="width:100%"><p class="note">見本(架空の方への診断例)から一部のページを抜粋しています</p></div>
+</div>
+</div></section>
+
+<section class="band" id="menu"><div class="wrap">
+<h2>4つの診断</h2>
+<p class="lead">お申し込みとお支払いは、ココナラから安心してどうぞ。</p>
+<div class="menu">
+<a href="https://coconala.com/services/4528434"><img src="c1.jpg" alt="診断書の見本の表紙" loading="lazy"><div><div class="for">イラスト・アイコンを描く人へ</div><h3>依頼が来ない！を卒業。<br>原因を一緒に見つけます</h3><p>X・ポートフォリオ・出品ページを、依頼する人の目線で見ます。</p><span class="price">4,000円 <small>2026年12月31日まで(1月から5,000円)</small></span><span class="go">ココナラで見る →</span></div></a>
+<a href="https://coconala.com/services/4528436"><img src="c2.jpg" alt="診断書の見本の表紙" loading="lazy"><div><div class="for">漫画を描く人へ</div><h3>読まれる漫画へ！<br>商業作家が本気で一緒に直します</h3><p>読まれたい・声がかかりたい、目的に合わせて見ます。</p><span class="price">5,000円 <small>2026年12月31日まで(1月から6,500円)</small></span><span class="go">ココナラで見る →</span></div></a>
+<a href="https://coconala.com/services/4528437"><img src="c3.jpg" alt="診断書の見本の表紙" loading="lazy"><div><div class="for">ひとりサークルの人へ</div><h3>頒布を伸ばしたい！<br>ひとりサークルに寄り添います</h3><p>告知・お品書き・通販・当日の机の上まで見ます。</p><span class="price">4,000円 <small>2026年12月31日まで(1月から5,000円)</small></span><span class="go">ココナラで見る →</span></div></a>
+<a href="https://coconala.com/services/4528441"><img src="c4.jpg" alt="診断書の見本の表紙" loading="lazy"><div><div class="for">事務に追われている人へ</div><h3>事務はAIへ！<br>描く時間を一緒に取り戻します</h3><p>毎日の事務を聞き取り、任せ方を一緒に決めます。</p><span class="price">3,000円 <small>2026年12月31日まで(1月から4,000円)</small></span><span class="go">ココナラで見る →</span></div></a>
+</div>
+<p class="note">いまは出店記念価格です。オプション(追加の質問・特急など)はココナラのページでご確認ください。</p>
+</div></section>
+
+<section class="band" id="flow" style="background:#fff"><div class="wrap">
+<h2>進め方</h2>
+<p class="lead">通話はありません。やりとりはすべてメッセージで、あなたのペースで。</p>
+<div class="flow">
+<div><b>1. お申し込み</b>URLと「どうなりたいか」を教えてください</div>
+<div><b>2. ヒアリングシート</b>お気持ちをうかがう質問に答えていただきます</div>
+<div><b>3. 診断書のお届け</b>3〜5日でPDFをお届けします(遅くとも8日以内)</div>
+<div><b>4. ご質問</b>届いてから3日以内に3往復まで</div>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>大事にしていること</h2>
+<p class="lead">安心してお任せいただけるように、決めていることです。</p>
+<ul class="promise">
+<li><b>ダメ出しだけで終わらせない</b>　強みから先に、直し方の見本までセットで</li>
+<li><b>追加の売り込みをしない</b>　診断書で完結します</li>
+<li><b>通話・ビデオ通話なし</b>　すべて文字のやりとりです</li>
+<li><b>いただいた情報は診断だけに</b>　ほかには出しません</li>
+</ul>
+<div class="who" style="margin-top:36px"><b>担当について</b>
+<p style="margin:6px 0 10px">現役の漫画家・イラストレーターが、ひとりで最後まで担当します。</p>
+<ul style="margin:0;padding-left:1.2em">
+<li>出版社の月刊誌で連載、単行本化。漫画賞の受賞歴あり</li>
+<li>出版社の商業案件から個人のお客さまのご依頼まで、描く側として多数</li>
+<li>同人誌即売会にはひとりサークルで30回以上参加、発行25冊以上。壁配置も経験</li>
+<li>芸術大学で学び直し中。心理カウンセラーなど15以上の資格と、法人を運営した経験</li>
+<li>ココナラは依頼する側としても何度も利用しているので、頼む人の気持ちが分かります</li>
+</ul></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>ご依頼・ご相談</h2>
+<p>ココナラからのお申し込みがいちばんスムーズです。<br>ココナラのアカウントをお持ちでない方は、メールでもお受けします(料金・内容はココナラと同じです)。</p>
+<a class="mail" href="mailto:wsstudio.office@gmail.com">wsstudio.office@gmail.com</a>
+<p style="margin-top:22px"><a href="../">WSStudioのほかのサービスを見る</a></p>
+</div></section>
+<footer>© WSStudio(ダブリューエス スタジオ)</footer>
+</body>
+</html>

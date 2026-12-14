@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fcfbff;--ink:#3f3852;--sub:#7a7290;--pale:#f1edfb;--lav:#b3a6dc;--deep:#7a6bb5;--rose:#e9b8c8;--line:#e6e0f5}
+:root{--bg:#fdfcf8;--ink:#3e3a3c;--sub:#7d7478;--pale:#f3faf6;--lav:#e2a0ac;--deep:#5f9c86;--rose:#e2a0ac;--line:#e9e1d6}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;font-feature-settings:"palt";line-height:1.9}
 a{color:var(--deep)}
@@ -25,12 +25,13 @@ header{display:flex;justify-content:space-between;align-items:center;padding:22p
 .logo b{font-weight:900;font-size:22px;letter-spacing:.02em;line-height:1.1}
 .logo small{display:block;font-size:10.5px;font-weight:500;color:var(--sub);letter-spacing:.1em}
 nav a{margin-left:22px;font-size:14px;color:var(--ink);text-decoration:none;font-weight:700}
-.top{background:radial-gradient(circle at 80% 20%,#fff 0,#f4f0fc 35%,#ebe4f8 70%,#f6eaf1 100%)}
+.top{background:linear-gradient(160deg,#fff8ec 0,#f3faf6 45%,#fbeef1 100%)}
 .hero{padding:60px 0 100px;position:relative;min-height:470px}
 .hero .k{color:var(--deep);font-weight:700;font-size:16px}
 .hero h1{font-size:56px;font-weight:900;line-height:1.35;margin:14px 0 22px;letter-spacing:.01em}
-.hero p{font-size:18px;max-width:560px;color:#564d6a;margin:0}
-.hero .mark{position:absolute;right:0;top:40px;width:380px;opacity:.95}
+.hero p{font-size:18px;max-width:560px;color:#5a5155;margin:0}
+.hero .mark{position:absolute;right:30px;bottom:-10px;height:470px;width:auto}
+.hero .tsumugi{position:absolute;right:230px;bottom:30px;font-size:13px;font-weight:700;color:var(--deep);text-decoration:none;background:#fff;border-radius:999px;padding:6px 16px}
 .star{position:absolute;color:var(--lav);font-size:26px}
 .band{padding:90px 0}
 h2{font-size:32px;font-weight:900;margin:0 0 8px;display:flex;align-items:center;gap:10px}
@@ -51,8 +52,8 @@ section.plain{padding:20px 0 90px}
 .about dt,.about dd{margin:0;padding:12px 0;border-bottom:1.5px dashed var(--line)}
 .about dt:nth-last-of-type(1),.about dd:last-child{border-bottom:none}
 .about dt{color:var(--sub)}
-.contact{background:linear-gradient(135deg,#d9cff2,#f3d9e5);text-align:center;padding:80px 0}
-.contact p{color:#564d6a;margin:0 0 20px}
+.contact{background:linear-gradient(135deg,#d6ece3,#f6dde3);text-align:center;padding:80px 0}
+.contact p{color:#5a5155;margin:0 0 20px}
 .contact h2{justify-content:center}
 .contact .mail{display:inline-block;background:#fff;color:var(--deep);font-size:26px;font-weight:900;text-decoration:none;padding:14px 36px;border-radius:999px}
 .contact .sns{margin-top:26px;font-size:15px}
@@ -60,7 +61,7 @@ section.plain{padding:20px 0 90px}
 footer{text-align:center;font-size:13px;color:var(--sub);padding:30px 0}
 @media(max-width:760px){
  nav{display:none}
- .hero{padding:30px 0 60px;min-height:0}.hero h1{font-size:36px}.hero .mark{position:static;width:220px;display:block;margin:0 0 10px auto}
+ .hero{padding:30px 0 60px;min-height:0}.hero h1{font-size:36px}.hero .mark{position:static;height:300px;width:auto;display:block;margin:10px auto 0}.hero .tsumugi{position:static;display:table;margin:6px auto 0}
  .item{grid-template-columns:1fr;gap:18px;padding:20px}
  .steps{grid-template-columns:1fr 1fr}
  .about dl{grid-template-columns:100px 1fr;padding:6px 16px}
@@ -75,8 +76,8 @@ footer{text-align:center;font-size:13px;color:var(--sub);padding:30px 0}
 <div class="hero">
 <div class="k">小さな制作スタジオ WSStudio(ダブリューエス スタジオ)</div>
 <h1>プロの目で、<br>やさしく、かわいく。</h1>
-<p>結婚式の紙物とゲーム、描く人のためのアカウント診断、漫画用の3D素材、事務をAIに任せる仕組み。美しさとかわいさを大事に、ひとつずつ丁寧につくります。</p>
-<img class="mark" src="wmark.png" alt="WSStudioのロゴ"><span class="star" style="left:46%;top:30px">✦</span><span class="star" style="left:52%;bottom:60px;font-size:16px">✦</span>
+<p>個人勢VTuberさんの記念日グッズや配信画面、結婚式の紙物とゲーム、描く人のためのアカウント診断、漫画用の3D素材、事務をAIに任せる仕組み。美しさとかわいさを大事に、ひとつずつ丁寧につくります。</p>
+<img class="mark" src="vtuber/stand.png" alt="WSStudioのアシスタント、つむぎ"><a class="tsumugi" href="tsumugi/">アシスタントのつむぎです</a><span class="star" style="left:46%;top:30px">✦</span><span class="star" style="left:52%;bottom:60px;font-size:16px">✦</span>
 </div>
 </div></div>
 

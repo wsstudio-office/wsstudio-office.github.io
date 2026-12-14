@@ -16,7 +16,7 @@
 <style>
 :root{--bg:#fdfcf8;--ink:#3e3a3c;--sub:#7d7478;--pale:#f3faf6;--lav:#e2a0ac;--deep:#5f9c86;--rose:#e2a0ac;--line:#e9e1d6}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;font-feature-settings:"palt";line-height:1.9}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;font-feature-settings:"palt";line-height:1.9;word-break:auto-phrase}
 a{color:var(--deep)}
 .wrap{max-width:980px;margin:0 auto;padding:0 28px}
 header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
@@ -28,7 +28,7 @@ nav a{margin-left:22px;font-size:14px;color:var(--ink);text-decoration:none;font
 .top{background:linear-gradient(160deg,#fff8ec 0,#f3faf6 45%,#fbeef1 100%)}
 .hero{padding:60px 0 100px;position:relative;min-height:470px}
 .hero .k{color:var(--deep);font-weight:700;font-size:16px}
-.hero h1{font-size:56px;font-weight:900;line-height:1.35;margin:14px 0 22px;letter-spacing:.01em}
+.nb{display:inline-block}.hero h1{font-size:56px;font-weight:900;line-height:1.35;margin:14px 0 22px;letter-spacing:.01em}
 .hero p{font-size:18px;max-width:560px;color:#5a5155;margin:0}
 .hero .mark{position:absolute;right:30px;bottom:-10px;height:470px;width:auto}
 .hero .tsumugi{position:absolute;right:230px;bottom:30px;font-size:13px;font-weight:700;color:var(--deep);text-decoration:none;background:#fff;border-radius:999px;padding:6px 16px}
@@ -74,9 +74,9 @@ footer{text-align:center;font-size:13px;color:var(--sub);padding:30px 0}
 <header><a class="logo" href="#"><img src="wmark.png" alt=""><span><b>WSStudio</b><small>ダブリューエス スタジオ</small></span></a>
 <nav><a href="#works">つくるもの</a><a href="#flow">進め方</a><a href="#about">スタジオについて</a><a href="#contact">お問い合わせ</a></nav></header>
 <div class="hero">
-<div class="k">小さな制作スタジオ WSStudio(ダブリューエス スタジオ)</div>
-<h1>プロの目で、<br>やさしく、かわいく。</h1>
-<p>個人勢VTuberさんの記念日グッズや配信画面、結婚式の紙物とゲーム、描く人のためのアカウント診断、漫画用の3D素材、事務をAIに任せる仕組み。美しさとかわいさを大事に、ひとつずつ丁寧につくります。</p>
+<div class="k"><span class="nb">小さな制作スタジオ</span> <span class="nb">WSStudio</span><span class="nb">(ダブリューエス スタジオ)</span></div>
+<h1>プロの目で、<br><span class="nb">やさしく、</span><wbr><span class="nb">かわいく。</span></h1>
+<p>個人勢VTuberさんの記念日グッズや配信画面、結婚式の紙物とゲーム、描く人のためのアカウント診断、漫画用の3D素材、事務をAIに任せる仕組み。美しさとかわいさを大事に、<span class="nb">ひとつずつ丁寧につくります。</span></p>
 <img class="mark" src="vtuber/stand.png" alt="WSStudioのアシスタント、つむぎ"><a class="tsumugi" href="tsumugi/">アシスタントのつむぎです</a><span class="star" style="left:46%;top:30px">✦</span><span class="star" style="left:52%;bottom:60px;font-size:16px">✦</span>
 </div>
 </div></div>
@@ -91,7 +91,7 @@ footer{text-align:center;font-size:13px;color:var(--sub);padding:30px 0}
 <a class="btn" href="https://coconala.com/services/4528583">ココナラで見る</a></div></div>
 
 <div class="item"><img src="game.jpg" alt="結婚式でゲストが遊べるドット絵ゲーム" loading="lazy">
-<div><div class="for">余興や二次会に</div><h3>ふたりが主役の結婚式ゲーム</h3>
+<div><div class="for">余興や二次会に</div><h3>ふたりが主役の<span class="nb">結婚式ゲーム</span></h3>
 <p>お名前・日付・なれそめ入りのドット絵ゲーム。ゲストはQRコードからスマホで遊べます。アプリはいりません。</p>
 <a class="btn" href="https://coconala.com/services/4528324">ココナラで見る</a></div></div>
 

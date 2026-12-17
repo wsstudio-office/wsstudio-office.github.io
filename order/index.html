@@ -160,7 +160,7 @@ const ADD=[
  {id:"face",name:"表情ちがいを追加",note:"1つごと",price:1000,count:true},
  {id:"waist",name:"ミニキャラを腰上イラストに",note:"",price:4000},
  {id:"goods",name:"グッズのデータを追加",note:"1種ごと",price:2000,count:true},
- {id:"rush",name:"特急(お届けを半分の日数に)",note:"料金の3割増し",rate:.3}
+ {id:"rush",name:"特急(通常の半分以下の日数でお届け)",note:"通常料金の3割増し",rate:.3}
 ];
 const SALE_END=new Date("2027-01-31T23:59:59+09:00");
 const $=s=>document.querySelector(s);
@@ -203,7 +203,7 @@ function calc(){
  let dueTxt=`お支払いから<b>${days}日</b>ほど。今日お支払いなら<b>${md(ready)}</b>ごろのお届けです`;
  const u=$("#useday").value;
  if(u){const ud=new Date(u+"T00:00:00");if(ud<ready)dueTxt+=`。使う日(${md(ud)})に間に合うかは、お返事でご相談させてください`}
- $("#due").innerHTML=dueTxt;
+ if(state.add.rush)dueTxt+="。特急の日数は素材と内容がそろってから数えます。最短は翌営業日22:00までのお届け(前日18:00までのご相談)で、内容によってはお受けできないこともあります";$("#due").innerHTML=dueTxt;
  const body=[`WSStudio様`,``,`ホームページのお見積りから依頼します。`,``,`■作りたいもの：${b.name}${b.per?`(${state.qty}点)`:""}`,
   ...ADD.filter(a=>state.add[a.id]).map(a=>`■オプション：${a.name}${a.count?`×${state.add[a.id]}`:""}`),
   `■目安の合計：${yen(total)}円から`,`■使う日・記念日：${u||"未定"}`,`■お名前：${$("#name").value}`,`■イメージ・資料：`,$("#memo").value,``,`よろしくお願いいたします。`].join("\n");

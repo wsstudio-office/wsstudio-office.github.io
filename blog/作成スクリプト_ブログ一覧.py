@@ -2,7 +2,7 @@
 import json, html, os
 d=os.path.dirname(os.path.abspath(__file__))
 posts=json.load(open(os.path.join(d,'posts.json'),encoding='utf-8'))
-cards=''.join(f'''<a class="card" href="{html.escape(p['url'])}" target="_blank" rel="noopener"><span class="src">{html.escape(p['src'])}・{html.escape(p['tag'])}</span><b>{html.escape(p['title'])}</b><span class="lead">{html.escape(p['lead'])}</span></a>''' for p in posts)
+cards=''.join(f'''<a class="card" href="{html.escape(p['url'])}" {'' if p['url'].startswith('/') else 'target="_blank" rel="noopener"'}><span class="src">{html.escape(p['src'])}・{html.escape(p['tag'])}</span><b>{html.escape(p['title'])}</b><span class="lead">{html.escape(p['lead'])}</span></a>''' for p in posts)
 page=f'''<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ブログ・制作のこと｜WSStudio(ダブリューエス スタジオ)</title>
@@ -25,9 +25,9 @@ footer{{border-top:1px solid var(--line);margin-top:20px;padding:24px 0 40px;fon
 </style></head><body><div class="wrap">
 <header><a class="logo" href="/"><b>WSStudio</b><small>ダブリューエス スタジオ</small></a><a class="back" href="/">トップへ</a></header>
 <h1>ブログ・制作のこと</h1>
-<p class="intro">作りながら考えたこと、迷ったことを書いています。記事はココナラのブログとnoteに置いています。</p>
+<p class="intro">作りながら考えたこと、迷ったことを書いています。このサイトの記事のほか、ココナラのブログとnoteにも置いています。</p>
 {cards}
 <footer>WSStudio(ダブリューエス スタジオ)　<a href="/" style="color:var(--mintd)">トップへもどる</a></footer>
-</div></body></html>'''
+</div><script data-goatcounter="https://wsstudio-office.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>'''
 open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(page)
 print(len(posts),'件')

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>歌ってみた動画の作例｜WSStudio(ダブリューエス スタジオ)</title>
+<meta name="description" content="歌ってみた動画(MV)の作例です。ポップ、バラード、レトロゲーム風、静かな曲、ロックの5曲ぶん。動画用の1枚絵と、光や雪が動くループも載せています。">
+<meta property="og:title" content="歌ってみた動画の作例｜WSStudio">
+<meta property="og:description" content="曲に合わせた1枚絵と、歌詞の文字の動きまで。5曲ぶんの作例です。">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://wsstudio-office.github.io/works/utattemita-mv/yonabe.jpg">
+<link rel="canonical" href="https://wsstudio-office.github.io/works/utattemita-mv/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+
+<style>
+:root{--bg:#fdfcf8;--ink:#3e3a3c;--sub:#7d7478;--pale:#f3faf6;--lav:#e2a0ac;--deep:#5f9c86;--rose:#e2a0ac;--line:#e9e1d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:500;font-feature-settings:"palt";line-height:1.9;word-break:auto-phrase}
+a{color:var(--deep)}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.logo img{height:38px}
+.logo b{font-weight:900;font-size:22px;letter-spacing:.02em;line-height:1.1}
+.logo small{display:block;font-size:10.5px;font-weight:500;color:var(--sub);letter-spacing:.1em}
+nav a{margin-left:22px;font-size:14px;color:var(--ink);text-decoration:none;font-weight:700}
+.top{background:linear-gradient(160deg,#fff8ec 0,#f3faf6 45%,#fbeef1 100%)}
+.hero{padding:60px 0 100px;position:relative;min-height:470px}
+.hero .k{color:var(--deep);font-weight:700;font-size:16px}
+.nb{display:inline-block}.hero h1{font-size:56px;font-weight:900;line-height:1.35;margin:14px 0 22px;letter-spacing:.01em}
+.hero p{font-size:18px;max-width:560px;color:#5a5155;margin:0}
+.hero .mark{position:absolute;right:30px;bottom:-10px;height:470px;width:auto}
+.hero .tsumugi{position:absolute;right:230px;bottom:30px;font-size:13px;font-weight:700;color:var(--deep);text-decoration:none;background:#fff;border-radius:999px;padding:6px 16px}
+.star{position:absolute;color:var(--lav);font-size:26px}
+.band{padding:90px 0}
+h2{font-size:32px;font-weight:900;margin:0 0 8px;display:flex;align-items:center;gap:10px}
+h2:before{content:"✦";color:var(--lav);font-size:22px}
+.lead{color:var(--sub);margin:0 0 40px}
+.item{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center;padding:30px;margin-bottom:26px;background:#fff;border-radius:24px;border:1.5px solid var(--line)}
+.item img{width:100%;display:block;border-radius:14px}
+.item h3{font-size:24px;font-weight:900;margin:0 0 6px}
+.item .for{font-size:14px;color:var(--deep);font-weight:700}
+.item p{margin:8px 0 14px}
+.item .btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 22px;border-radius:999px;margin:0 4px 6px 0}
+.item .price{font-size:14px;color:var(--sub);margin-left:8px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:10px}
+.steps div{background:#fff;border-radius:18px;padding:18px 16px;font-size:15px;border:1.5px solid var(--line)}
+.steps b{display:block;font-size:17px;margin-bottom:4px;color:var(--deep)}
+section.plain{padding:20px 0 90px}
+.about dl{display:grid;grid-template-columns:160px 1fr;margin:24px 0 0;background:#fff;border-radius:20px;padding:10px 28px;border:1.5px solid var(--line)}
+.about dt,.about dd{margin:0;padding:12px 0;border-bottom:1.5px dashed var(--line)}
+.about dt:nth-last-of-type(1),.about dd:last-child{border-bottom:none}
+.about dt{color:var(--sub)}
+.contact{background:linear-gradient(135deg,#d6ece3,#f6dde3);text-align:center;padding:80px 0}
+.contact p{color:#5a5155;margin:0 0 20px}
+.contact h2{justify-content:center}
+.contact .mail{display:inline-block;background:#fff;color:var(--deep);font-size:26px;font-weight:900;text-decoration:none;padding:14px 36px;border-radius:999px}
+.contact .sns{margin-top:26px;font-size:15px}
+.contact .sns a{color:var(--ink);margin:0 12px;font-weight:700}
+footer{text-align:center;font-size:13px;color:var(--sub);padding:30px 0}
+@media(max-width:760px){
+ nav{display:none}
+ .hero{padding:30px 0 60px;min-height:0}.hero h1{font-size:36px}.hero .mark{position:static;height:300px;width:auto;display:block;margin:10px auto 0}.hero .tsumugi{position:static;display:table;margin:6px auto 0}
+ .item{grid-template-columns:1fr;gap:18px;padding:20px}
+ .steps{grid-template-columns:1fr 1fr}
+ .about dl{grid-template-columns:100px 1fr;padding:6px 16px}
+ #calendar+div iframe{height:420px}
+ .contact .mail{font-size:19px;padding:12px 22px}
+}
+
+.pagehead{padding:30px 0 50px}
+.pagehead h1{font-size:44px;font-weight:900;line-height:1.4;margin:10px 0 14px}
+.pagehead p{font-size:17px;max-width:640px;color:#5a5155;margin:0}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.gal figure{margin:0;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:12px 12px 8px}
+.gal img{width:100%;height:auto;display:block;border-radius:10px}
+.gal figcaption{font-size:15px;font-weight:700;padding:8px 4px 2px}
+.note{color:var(--sub);font-size:14px;margin:22px 0 0}
+.price{width:100%;border-collapse:collapse;background:#fff;border-radius:20px;overflow:hidden;border:1.5px solid var(--line)}
+.price th,.price td{text-align:left;padding:14px 22px;border-bottom:1.5px dashed var(--line);font-weight:500}
+.price tr:last-child th,.price tr:last-child td{border-bottom:none}
+.price td{text-align:right;font-weight:900;white-space:nowrap}
+.cta{margin-top:30px}
+.cta a{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;font-weight:700;padding:12px 28px;border-radius:999px;margin:0 8px 10px 0}
+.cta a.sub{background:#fff;color:var(--deep);border:1.5px solid var(--deep)}
+@media(max-width:760px){.pagehead h1{font-size:32px}.gal{grid-template-columns:1fr;gap:16px}.price th,.price td{padding:12px 14px;font-size:15px}}
+.gal video{width:100%;height:auto;display:block;border-radius:10px;background:#000}
+.gal figcaption small{display:block;font-weight:500;color:var(--sub);font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+<header><a class="logo" href="/"><img src="/wmark.png" alt=""><span><b>WSStudio</b><small>ダブリューエス スタジオ</small></span></a>
+<nav><a href="/#works">つくるもの</a><a href="/blog/">ブログ</a><a href="/order/">お見積り</a><a href="/#contact">お問い合わせ</a></nav></header>
+<div class="pagehead">
+<div class="k" style="color:var(--deep);font-weight:700">VTuber・歌い手さんへ</div>
+<h1>歌ってみた動画の作例</h1>
+<p>曲に合わせた1枚絵と、歌詞の文字の動きまでまとめてお作りします。作例は5曲ぶん、それぞれ20秒ほど。モデルはWSStudioのアシスタントのつむぎと、作例用のキャラクターの霧矢ハクです。</p>
+</div>
+</div></div>
+
+<div class="band"><div class="wrap">
+<h2>動画の作例</h2>
+<p class="lead">再生すると音が出ます。曲は作例用に作ったもので、歌は入っていません。</p>
+<div class="gal"><figure><video controls preload="none" playsinline poster="yonabe.jpg" width="854" height="480"><source src="yonabe.mp4" type="video/mp4"></video><figcaption>夜なべ<small>夜のバラード。机の上の小物から朝の光まで</small></figcaption></figure><figure><video controls preload="none" playsinline poster="save.jpg" width="854" height="480"><source src="save.mp4" type="video/mp4"></video><figcaption>セーブしますか？<small>レトロゲーム風。ドット絵の部屋とメッセージ窓</small></figcaption></figure><figure><video controls preload="none" playsinline poster="reido.jpg" width="854" height="480"><source src="reido.mp4" type="video/mp4"></video><figcaption>零度<small>静かな曲。冬の夜の録音スタジオ</small></figcaption></figure><figure><video controls preload="none" playsinline poster="alert.jpg" width="854" height="480"><source src="alert.mp4" type="video/mp4"></video><figcaption>アラート<small>ロック。地下のライブハウスと警告灯</small></figcaption></figure><figure><video controls preload="none" playsinline poster="nuime.jpg" width="854" height="480"><source src="nuime.mp4" type="video/mp4"></video><figcaption>ぬいめ<small>ポップ。昼のアトリエと赤い糸</small></figcaption></figure></div>
+<p class="note">歌詞の文字は、曲ごとに書体と動かし方を変えています。お持ちの立ち絵や、ご希望のモチーフを絵の中に入れてお作りします。</p>
+</div></div>
+
+<section class="plain"><div class="wrap">
+<h2>動画用の1枚絵</h2>
+<p class="lead">背景と小物まで描き込んだ1枚絵です。同じ部屋の夜と朝のように、時間だけ変えた組もお作りできます。</p>
+<div class="gal"><figure><img src="ill_yonabe_night.jpg" alt="歌ってみた動画用の1枚絵 夜の作業部屋" loading="lazy" width="1280" height="720"><figcaption>夜の作業部屋</figcaption></figure><figure><img src="ill_yonabe_morning.jpg" alt="歌ってみた動画用の1枚絵 同じ部屋の朝" loading="lazy" width="1280" height="720"><figcaption>同じ部屋の朝</figcaption></figure><figure><img src="ill_nuime.jpg" alt="歌ってみた動画用の1枚絵 昼のアトリエ" loading="lazy" width="1280" height="720"><figcaption>昼のアトリエ</figcaption></figure><figure><img src="ill_save.jpg" alt="歌ってみた動画用の1枚絵 ドット絵の部屋" loading="lazy" width="1280" height="720"><figcaption>ドット絵の部屋</figcaption></figure><figure><img src="ill_reido.jpg" alt="歌ってみた動画用の1枚絵 冬の夜の録音スタジオ" loading="lazy" width="1280" height="720"><figcaption>冬の夜の録音スタジオ</figcaption></figure><figure><img src="ill_alert.jpg" alt="歌ってみた動画用の1枚絵 地下のライブハウス" loading="lazy" width="1280" height="720"><figcaption>地下のライブハウス</figcaption></figure></div>
+</div></section>
+
+<section class="plain"><div class="wrap">
+<h2>動く1枚絵(ループ)</h2>
+<p class="lead">光や雪だけがゆっくり動く6秒のループです。配信の待機画面や、歌ってみたの背景に。</p>
+<div class="gal"><figure><video autoplay muted loop playsinline preload="metadata" poster="loop_yonabe.jpg" width="1280" height="720"><source src="loop_yonabe.mp4" type="video/mp4"></video><figcaption>ランプのゆらぎと、ほこり</figcaption></figure><figure><video autoplay muted loop playsinline preload="metadata" poster="loop_reido.jpg" width="1280" height="720"><source src="loop_reido.mp4" type="video/mp4"></video><figcaption>雪と、機材のあかり</figcaption></figure><figure><video autoplay muted loop playsinline preload="metadata" poster="loop_alert.jpg" width="1280" height="720"><source src="loop_alert.mp4" type="video/mp4"></video><figcaption>警告灯の明滅</figcaption></figure><figure><video autoplay muted loop playsinline preload="metadata" poster="loop_nuime.jpg" width="1280" height="720"><source src="loop_nuime.mp4" type="video/mp4"></video><figcaption>窓からの光</figcaption></figure></div>
+</div></section>
+
+<section class="plain"><div class="wrap">
+<h2>ご依頼について</h2>
+<p class="lead">料金は、動画の長さと絵の枚数で変わります。お見積りでお伝えします。</p>
+<p class="note">音源(オケと歌)、立ち絵か三面図、入れたいモチーフをお送りください。文字のやりとりだけで進めます。絵の下描きにはAIを使っています。</p>
+<div class="cta"><a href="/order/">お見積りを相談する</a><a class="sub" href="/blog/utattemita-douga-nedan/">値段の目安を読む</a></div>
+</div></section>
+
+
+<footer>© WSStudio(ダブリューエス スタジオ)　<a href="/">トップへ</a></footer>
+<script data-goatcounter="https://wsstudio-office.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

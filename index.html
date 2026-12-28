@@ -71,6 +71,38 @@ footer{text-align:center;font-size:13px;color:var(--sub);padding:30px 0}
 .jump{margin:-18px 0 34px}.jump a{display:inline-block;margin:0 8px 8px 0;padding:7px 18px;border:1.5px solid var(--deep);border-radius:999px;color:var(--deep);font-weight:700;font-size:14px;text-decoration:none;background:#fff}
 h3.grp{font-size:25px;font-weight:900;margin:54px 0 20px;padding-left:14px;border-left:8px solid var(--lav);scroll-margin-top:20px}
 h3.grp:first-of-type{margin-top:0}
+
+/* ===== 動き(12/28見本) ===== */
+html{scroll-behavior:smooth}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--deep);z-index:60}
+#bar{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(253,252,248,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .35s ease}
+#bar.on{transform:none}
+#bar .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+#bar .logo img{height:28px}#bar .logo b{font-size:17px}
+#bar nav a{font-size:13px;margin-left:18px}
+#bar .cta{background:var(--deep);color:#fff;border-radius:999px;padding:6px 16px;margin-left:18px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.l{transform:translateX(-40px)}.rv.r{transform:translateX(40px)}
+.rv.in{opacity:1;transform:none}
+.item{transition:box-shadow .3s,transform .3s}
+.item:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(95,156,134,.14)}
+.item img{transition:transform .6s}.item:hover img{transform:scale(1.03)}
+.item>img{overflow:hidden}
+.hero .k,.hero h1,.hero p{animation:up .9s both}.hero h1{animation-delay:.12s}.hero p{animation-delay:.28s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero .mark{animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.star{animation:tw 3.2s ease-in-out infinite}.star:nth-of-type(2n){animation-delay:1.4s}
+@keyframes tw{50%{opacity:.35;transform:scale(.8) rotate(20deg)}}
+.steps{position:relative}
+.steps:before{content:"";position:absolute;left:0;top:50%;height:2px;width:0;background:var(--lav);transition:width 1.4s ease .2s;z-index:0}
+.steps.in:before{width:100%}
+.steps div{position:relative;z-index:1}
+h2.rv:before{display:inline-block;transition:transform .9s}h2.rv.in:before{transform:rotate(180deg)}
+#totop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;background:#fff;border:1.5px solid var(--deep);color:var(--deep);font-weight:900;display:flex;align-items:center;justify-content:center;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+#totop.on{opacity:1;pointer-events:auto}
+@media(max-width:760px){#bar nav a:not(.cta){display:none}#bar nav{display:block}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -195,5 +227,22 @@ h3.grp:first-of-type{margin-top:0}
 </div></div>
 <footer>© 2026 WSStudio(ダブリューエス スタジオ)</footer>
 <script data-goatcounter="https://wsstudio-office.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+<div id="prog"></div>
+<div id="bar"><div class="wrap"><a class="logo" href="#"><img src="wmark.png" alt=""><span><b>WSStudio</b></span></a><nav><a href="#works">つくるもの</a><a href="#flow">進め方</a><a href="#about">スタジオについて</a><a class="cta" href="#contact">相談する</a></nav></div></div>
+<a id="totop" href="#" aria-label="ページの先頭へ">↑</a>
+<script>
+(function(){
+var q=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+q('h2,.lead,h3.grp,.jump,.about dl,.contact .mail,.contact p').forEach(function(e){e.classList.add('rv')});
+q('.item').forEach(function(e,i){e.classList.add('rv',i%2?'r':'l')});
+q('.steps div').forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=(i*.12)+'s'});
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'}):null;
+q('.rv,.steps').forEach(function(e){io?io.observe(e):e.classList.add('in')});
+var p=document.getElementById('prog'),b=document.getElementById('bar'),t=document.getElementById('totop');
+function f(){var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;p.style.width=(h>0?y/h*100:0)+'%';b.classList.toggle('on',y>420);t.classList.toggle('on',y>900)}
+addEventListener('scroll',f,{passive:true});f();
+})();
+</script>
 </body>
 </html>
